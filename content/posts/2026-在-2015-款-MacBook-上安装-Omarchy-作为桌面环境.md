@@ -12,7 +12,7 @@ tags:
   - MacBook
 categories:
   - 折腾
-draft: true
+draft: false
 weight: 1
 ---
 
