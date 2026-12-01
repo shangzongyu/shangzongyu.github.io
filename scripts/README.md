@@ -38,7 +38,7 @@ mise run blog:image 2026-工具推荐_T3-Code.md
 
 首次使用时，在本机的 `~/.config/upgit/config.toml` 的 `[uploaders.github]` 中设置 `pat`，也可以通过环境变量 `UPGIT_TOKEN` 提供。令牌需要 `shangzongyu/blog-image` 仓库的 `Contents` 读写权限。mise 会为此任务安装所需的 `upgit` 版本。
 
-命令会上传文章引用的 `.assets` 图片，再统一更新正文中的行内 Markdown 图片、HTML `<img src>` 和封面字段中的链接。上传失败时可重试，同一份图片内容会使用同一个远端路径。草稿状态和 Git 提交由作者控制，本地原图保留在 Git 忽略的配图目录中。
+命令会上传文章引用的 `.assets` 图片，确认远端文件可下载且内容一致后，再统一更新正文中的行内 Markdown 图片、HTML `<img src>` 和封面字段中的链接。链接保存后，命令会删除文章已改用图床链接的本地副本。上传或清理中断后可重跑，同一份图片内容会使用同一个远端路径。
 
 ### blog:fix - 修复 Markdown 格式 (zhlint --fix)
 

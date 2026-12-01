@@ -7,9 +7,12 @@ import re
 import stat
 import subprocess
 from collections.abc import Iterator
+from http.client import HTTPException
 from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
+from time import sleep
 from urllib.parse import unquote
+from urllib.request import urlopen
 
 IMAGE_OWNER = "shangzongyu"
 IMAGE_REPO = "blog-image"
@@ -134,17 +137,27 @@ def upload_files(staged: list[Path], target: str, work_dir: Path) -> dict[Path, 
     return dict(zip(staged, expected, strict=True))
 
 
-def upload_article_images(article: Path, posts: Path) -> int:
-    original = article.read_bytes()
-    text = original.decode("utf-8")
-    references = referenced_images(article, text)
-    if not references:
-        return 0
+def verify_remote_image(url: str, digest: str) -> None:
+    # GitHub Raw 可能在上传完成后才刷新缓存。
+    for delay in (0, 1, 2):
+        if delay:
+            sleep(delay)
+        try:
+            with urlopen(url, timeout=15) as response:
+                if hashlib.file_digest(response, "sha256").hexdigest() == digest:
+                    return
+        except (OSError, HTTPException):
+            continue
+    raise ValueError(f"无法确认图床文件可下载且内容一致：{url}")
 
-    # 固定远端目录和文件名，重试时同一份内容仍对应原来的 URL。
-    article_key = hashlib.sha256(
-        article.relative_to(posts).as_posix().encode()
-    ).hexdigest()[:20]
+
+def update_image_links(
+    article: Path,
+    original: bytes,
+    text: str,
+    references: list[tuple[int, int, Path]],
+    target: str,
+) -> tuple[str, set[str]]:
     with TemporaryDirectory(prefix="blog-images-") as tmp:
         work_dir = Path(tmp)
         images = {}
@@ -159,7 +172,9 @@ def upload_article_images(article: Path, posts: Path) -> int:
             if not staged_path.exists():
                 staged_path.write_bytes(content)
                 staged.append(staged_path)
-        urls = upload_files(staged, f"posts/{article_key}", work_dir)
+        urls = upload_files(staged, target, work_dir)
+        for path, url in urls.items():
+            verify_remote_image(url, path.stem)
 
     for start, end, path in reversed(references):
         text = text[:start] + urls[images[path]] + text[end:]
@@ -176,4 +191,71 @@ def upload_article_images(article: Path, posts: Path) -> int:
             replacement.replace(article)
         finally:
             replacement.unlink(missing_ok=True)
-    return len(staged)
+    return text, set(urls.values())
+
+
+def remove_uploaded_images(
+    article: Path, text: str, target: str, verified_urls: set[str]
+) -> int:
+    assets = article.with_suffix(".assets")
+    if assets.is_symlink() or not assets.is_dir():
+        return 0
+    prefix = f"{RAW_URL}/{target}/"
+    remote_urls = {
+        link for _, _, link in image_destinations(text) if link.startswith(prefix)
+    }
+    if not remote_urls:
+        return 0
+
+    # 正文里的普通链接和 Hugo 短代码也可能仍指向本地文件。
+    decoded_text = MARKDOWN_ESCAPE.sub(r"\1", unquote(html.unescape(text)))
+    saved = text.encode("utf-8")
+    removed = 0
+    for path in assets.rglob("*"):
+        if path.is_symlink() or not path.is_file():
+            continue
+        if path.relative_to(article.parent).as_posix() in decoded_text:
+            continue
+        try:
+            with path.open("rb") as image:
+                original_stat = os.fstat(image.fileno())
+                digest = hashlib.file_digest(image, "sha256").hexdigest()
+            url = f"{prefix}{digest}{path.suffix.lower()}"
+            if url not in remote_urls:
+                continue
+            if url not in verified_urls:
+                verify_remote_image(url, digest)
+                verified_urls.add(url)
+            if article.read_bytes() != saved:
+                raise ValueError("文章在清理配图期间已修改，请保存后重新运行命令。")
+            current_stat = path.lstat()
+            if (
+                os.path.samestat(current_stat, original_stat)
+                and current_stat.st_size == original_stat.st_size
+                and current_stat.st_mtime_ns == original_stat.st_mtime_ns
+                and current_stat.st_ctime_ns == original_stat.st_ctime_ns
+            ):
+                path.unlink()
+                removed += 1
+        except FileNotFoundError:
+            continue
+    return removed
+
+
+def upload_article_images(article: Path, posts: Path) -> tuple[int, int]:
+    original = article.read_bytes()
+    text = original.decode("utf-8")
+    references = referenced_images(article, text)
+    # 固定远端目录和文件名，重试时同一份内容仍对应原来的 URL。
+    article_key = hashlib.sha256(
+        article.relative_to(posts).as_posix().encode()
+    ).hexdigest()[:20]
+    target = f"posts/{article_key}"
+    verified_urls = set()
+    if references:
+        text, verified_urls = update_image_links(
+            article, original, text, references, target
+        )
+    uploaded = len(verified_urls)
+    removed = remove_uploaded_images(article, text, target, verified_urls)
+    return uploaded, removed

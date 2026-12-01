@@ -380,13 +380,15 @@ def cmd_image(args: argparse.Namespace) -> None:
             fail("请指定 content/posts/ 下的 Markdown 文章。")
         if not article.is_file():
             fail(f"找不到文章：{article}")
-        count = upload_article_images(article, CONTENT_DIR.resolve())
+        uploaded, removed = upload_article_images(article, CONTENT_DIR.resolve())
     except (OSError, ValueError) as error:
         fail(str(error))
-    if count:
-        ok(f"已处理 {count} 张本地图片并更新链接：{article.name}")
-    else:
-        info(f"没有需要上传的本地图片：{article.name}")
+    if uploaded:
+        ok(f"已上传 {uploaded} 张配图并更新链接：{article.name}")
+    if removed:
+        ok(f"已删除 {removed} 张已上传的本地配图：{article.name}")
+    if not uploaded and not removed:
+        info(f"没有需要上传或清理的本地配图：{article.name}")
 
 
 # ---------- 主入口 ----------
@@ -420,7 +422,7 @@ def main() -> None:
     p_date.add_argument("files", nargs="+", metavar="文件", help="文件路径（可多个，第二个参数若是日期则视为指定日期）")
     p_date.set_defaults(func=cmd_update_date)
 
-    p_image = sub.add_parser("image", help="上传文章引用的本地图片并替换链接")
+    p_image = sub.add_parser("image", help="上传文章配图、替换链接并清理本地副本")
     p_image.add_argument("article", metavar="文件", help="文章文件名或路径")
     p_image.set_defaults(func=cmd_image)
 
