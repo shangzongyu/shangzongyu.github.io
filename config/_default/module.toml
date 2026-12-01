@@ -1,2 +1,33 @@
+proxy = "https://proxy.golang.org|direct"
+
 [[imports]]
-path = "github.com/dillonzq/LoveIt"
+path = "github.com/shangzongyu/hugo-theme-aiovtue"
+ignoreConfig = true
+
+  [[imports.mounts]]
+  source = "themes/aiovtue/layouts"
+  target = "layouts"
+
+  [[imports.mounts]]
+  source = "themes/aiovtue/assets"
+  target = "assets"
+
+  [[imports.mounts]]
+  source = "themes/aiovtue/static"
+  target = "static"
+
+  [[imports.mounts]]
+  source = "static/fonts"
+  target = "static/fonts"
+
+  [[imports.mounts]]
+  source = "static/katex"
+  target = "static/katex"
+
+[[mounts]]
+source = "static"
+target = "static"
+
+[[mounts]]
+source = "assets/img/avatar.png"
+target = "static/img/avatar.png"

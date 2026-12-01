@@ -6,7 +6,7 @@
 
 - **类型**: Hugo 个人博客
 - **工具管理**: 使用 mise，版本和任务统一维护在 `mise.toml`；运行工具时使用 `mise run` 或 `mise exec --`
-- **主题**: LoveIt v0.3.1（通过 Go Modules 引入，见 `go.mod`；项目 `layouts/` 下有兼容性覆盖模板）
+- **主题**: AIOVTUE 自用 fork（`shangzongyu/hugo-theme-aiovtue`，通过 Go Modules 引入，见 `go.mod`；布局、样式和兼容处理维护在主题仓库）
 - **内容语言**: 中文（zh-cn）
 - **主分支**: `master`（注意不是 main）
 - **部署**: GitHub Actions 自动部署到 `gh-pages` 分支

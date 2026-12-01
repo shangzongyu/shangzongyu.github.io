@@ -1,6 +1,6 @@
 # 个人博客
 
-基于 Hugo 和 LoveIt 主题的中文博客，使用 Typora 编辑，`upgit` / `piclist` 上传图片，GitHub Pages 托管。
+基于 Hugo 和 AIOVTUE 主题的中文博客，使用 Typora 编辑，`upgit` / `piclist` 上传图片，GitHub Pages 托管。
 
 ## 开发环境
 
@@ -13,6 +13,8 @@ mise run hooks:install
 ```
 
 [mise.toml](mise.toml) 固定 Hugo Extended、Go、Dart Sass、Node.js、Python、uv、zhlint 和 pre-commit 的版本。Python 脚本依赖仍由 uv 管理。
+
+主题通过 Hugo Modules 引用自己的 fork (`github.com/shangzongyu/hugo-theme-aiovtue`)，版本固定在 `go.mod`。升级时先验证主题，再更新模块版本。分类和标签图表使用随站点发布的 Apache ECharts 5.6.0 精简版，下载的主题模块不包含这组 vendor 资源，分发文件与许可由博客的 `static/vendor/echarts/` 提供。
 
 ## 常用命令
 
