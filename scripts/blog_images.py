@@ -23,7 +23,7 @@ FRONTMATTER = re.compile(
     r"\A\ufeff?---[ \t]*\r?\n(.*?)(?:^---[ \t]*\r?(?:\n|\Z))", re.MULTILINE | re.DOTALL
 )
 COVER_FIELD = re.compile(
-    r"""^featuredImage(?:Preview)?:[ \t]*(?:"(?P<double>[^"\r\n]*)"|'(?P<single>[^'\r\n]*)'|"""
+    r"""^(?:cover|featuredImage(?:Preview)?):[ \t]*(?:"(?P<double>[^"\r\n]*)"|'(?P<single>[^'\r\n]*)'|"""
     r"""(?P<plain>[^\r\n]*?))(?=[ \t]*(?:[ \t]#[^\r\n]*)?\r?$)""",
     re.MULTILINE,
 )

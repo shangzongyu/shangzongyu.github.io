@@ -30,7 +30,7 @@ mise run blog:new "文章标题" --no-open           # 创建后不打开 Typora
 
 ### blog:image - 上传文章配图
 
-写草稿时，在文章旁建立同名的 `.assets` 目录。例如 `2026-工具推荐_T3-Code.md` 的图片放在 `2026-工具推荐_T3-Code.assets/`，正文用 `![配图](2026-工具推荐_T3-Code.assets/screenshot.png)` 引用，封面在 `featuredImage` 中填写同样的相对路径。Markdown 图片链接里的路径如果有空格，可用尖括号包住路径或将空格写成 `%20`。
+写草稿时，在文章旁建立同名的 `.assets` 目录。例如 `2026-工具推荐_T3-Code.md` 的图片放在 `2026-工具推荐_T3-Code.assets/`，正文用 `![配图](2026-工具推荐_T3-Code.assets/screenshot.png)` 引用，封面在 `cover` 中填写同样的相对路径。脚本也识别旧文章的 `featuredImage` 和 `featuredImagePreview`。Markdown 图片链接里的路径如果有空格，可用尖括号包住路径或将空格写成 `%20`。
 
 ```bash
 mise run blog:image 2026-工具推荐_T3-Code.md
