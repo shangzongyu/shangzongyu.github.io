@@ -1,5 +1,4 @@
 name: Deploy Blog
-description: 推送 master 后自动构建 Hugo 站点并部署到 gh-pages；定时任务检查主题更新
 
 on:
   push:
@@ -11,13 +10,16 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
-# 同一时间只允许一个部署在跑，避免并发写入 gh-pages 分支
+# 正式部署只保留最新一轮，每个 PR 独立排队。
 concurrency:
-  group: deploy-blog
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('deploy-blog-pr-{0}', github.event.pull_request.number) || 'deploy-blog' }}
+  cancel-in-progress: true
 
 permissions:
   contents: write
+
+env:
+  HUGO_MODULE_PROXY: https://proxy.golang.org|direct
 
 jobs:
   # 仅在定时/手动触发时更新主题；
@@ -25,6 +27,7 @@ jobs:
   update-theme:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
 
@@ -40,6 +43,7 @@ jobs:
         run: hugo mod tidy
 
       - name: Commit changes
+        if: ${{ !env.ACT }}
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "CI: Update theme"
@@ -48,34 +52,45 @@ jobs:
   build-and-deploy:
     needs: update-theme
     if: >-
-      always() &&
+      !cancelled() &&
       (needs.update-theme.result == 'success' ||
       needs.update-theme.result == 'skipped')
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HUGO_CACHEDIR: ${{ github.workspace }}/.hugo-cache
     steps:
       - uses: actions/checkout@v5
+        if: github.event_name == 'push' || github.event_name == 'pull_request'
+        with:
+          fetch-depth: 0
+
+      # 主题更新会产生新提交，定时和手动部署需要构建更新后的分支。
+      - uses: actions/checkout@v5
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         with:
           fetch-depth: 0
           ref: ${{ github.ref }}
 
-      - name: Cache Hugo resources
+      - name: Cache Hugo modules and resources
         uses: actions/cache@v5
         with:
-          path: resources
-          key: ${{ runner.os }}-hugo-resources-${{ hashFiles('**/go.sum') }}
-          restore-keys: |
-            ${{ runner.os }}-hugo-resources-
+          path: |
+            .hugo-cache/modules
+            resources
+          key: ${{ runner.os }}-${{ runner.arch }}-hugo-${{ hashFiles('go.mod', 'go.sum', 'mise.toml') }}
 
       - name: 安装构建工具
         uses: jdx/mise-action@v4
         with:
-          install_args: "hugo-extended go"
+          install_args: "hugo-extended go github:sass/dart-sass"
 
       - name: Build
+        timeout-minutes: 5
         run: mise run --skip-tools build
 
       - name: Deploy 🚀
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && !env.ACT
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: gh-pages

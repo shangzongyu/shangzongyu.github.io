@@ -1,6 +1,7 @@
 [tools]
 hugo-extended = "0.166.0"
 go = "1.26.7"
+"github:sass/dart-sass" = "1.108.2"
 node = "24.15.0"
 python = "3.12.13"
 uv = "0.10.12"
