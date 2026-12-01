@@ -10,3 +10,4 @@ __pycache__/
 .go-cache/
 .hugo-cache/
 /.quiet
+/.assets/remote
