@@ -12,7 +12,7 @@ mise install
 mise run hooks:install
 ```
 
-[mise.toml](mise.toml) 固定 Hugo Extended、Go、Node.js、Python、uv、zhlint 和 pre-commit 的版本。Python 脚本依赖仍由 uv 管理。
+[mise.toml](mise.toml) 固定 Hugo Extended、Go、Dart Sass、Node.js、Python、uv、zhlint 和 pre-commit 的版本。Python 脚本依赖仍由 uv 管理。
 
 ## 常用命令
 
@@ -38,4 +38,14 @@ mise run build
 
 ## 部署
 
-推送 `master` 后，GitHub Actions 自动构建并部署到 `gh-pages`。CI 通过 [mise-action](https://github.com/jdx/mise-action) 安装 `mise.toml` 中指定的 Hugo Extended 和 Go，使本地与 CI 使用相同版本。
+推送 `master` 后，GitHub Actions 自动构建并部署到 `gh-pages`。CI 通过 [mise-action](https://github.com/jdx/mise-action) 安装 `mise.toml` 中指定的 Hugo Extended、Go 和 Dart Sass。
+
+启动 Docker 后，在仓库根目录用以下命令通过 [act](https://nektosact.com/) 测试构建作业。工作流会跳过部署步骤。
+
+```bash
+mise run ci:build
+```
+
+首次运行会下载 `act`、Docker 镜像和构建依赖。可以通过 `BLOG_ACT_IMAGE` 指定已有镜像，也可以用 `mise run ci:build -- --list` 只列出作业。
+
+只检查站点是否能构建时，可以直接运行 `mise run build`。

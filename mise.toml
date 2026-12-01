@@ -16,6 +16,17 @@ run = "hugo server -D -E -F"
 description = "构建静态网站"
 run = "hugo --minify --gc"
 
+[tasks."ci:build"]
+description = "用 act 在 Docker 中测试博客的 CI 构建"
+raw_args = true
+tools.act = "0.2.99"
+run = '''
+architecture=$(docker version --format '{% raw %}{{.Server.Arch}}{% endraw %}') &&
+act push -W .github/workflows/deploy.yml -j build-and-deploy \
+  -P "ubuntu-latest=${BLOG_ACT_IMAGE:-ghcr.io/catthehacker/ubuntu:act-24.04}" \
+  --container-architecture "linux/$architecture" --action-offline-mode --rm
+'''
+
 [tasks.lint]
 description = "检查文章的中文 Markdown 格式"
 run = 'zhlint "content/**/*.md"'
