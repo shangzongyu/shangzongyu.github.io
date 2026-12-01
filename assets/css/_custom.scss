@@ -38,6 +38,22 @@ body[theme="light"] {
   }
 }
 
+.page.home[data-home="posts"] {
+  width: 100%;
+  max-width: 52rem;
+
+  .summary .featured-image-preview {
+    padding: 0;
+    aspect-ratio: 16 / 7;
+    max-height: 18rem;
+
+    a {
+      position: absolute;
+      inset: 0;
+    }
+  }
+}
+
 .page.single .featured-image img {
   width: 100%;
   height: auto;
