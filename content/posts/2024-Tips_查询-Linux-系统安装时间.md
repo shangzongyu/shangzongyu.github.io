@@ -3,6 +3,7 @@ title: "Tips：查询 Linux 系统安装时间"
 description: 'Linux 系统安装之后，`root` 路径的创建时间是不会变更，因此可以通过做个特性来查找。'
 slug: tips-linux
 date: 2024-01-14 03:20:54+0000
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/5df5ae4b6f9390de8015/c36a1525033ae97fef3956cc02a80237867b796d61c7b9e7156a90978592566b.webp"
 categories:
   - Tips
 tags:

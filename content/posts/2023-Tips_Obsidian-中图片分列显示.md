@@ -3,7 +3,7 @@ title: "Tips: Obsidian 中图片分列显示"
 description: Obsidian 默认的情况下一行显示一张，如果想要照片排列成类似九宫格的样式，需要做一些额外的处理。具体的做法就是使用自定义 CSS 代码片段。
 slug: tips-obsidian
 date: 2023-03-13 06:34:23+0000
-featuredImage:
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/5936d04b4af41006ac59/cf227ffe718b0fb753e7fd8d2d7cac9ca8c8036327763b2510dc10bf6fcd5808.webp"
 tags:
   - obsidian
 weight: 1

@@ -3,7 +3,7 @@ title: "Tips: MySQL 和 PostgreSQL 的远程连接设置"
 description: 
 slug: mysql-postgresql
 date: 2024-12-02 02:41:53+0000
-featuredImage:
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/7485092670eb9e618f9b/a564aa5a157f68aa484af344fd70f2a4c3306e59e207c3abefd503325d557f98.webp"
 tags:
   - postgresql
   - mysql

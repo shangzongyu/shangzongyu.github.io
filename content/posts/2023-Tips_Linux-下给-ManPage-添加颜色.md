@@ -3,7 +3,7 @@ title: Tips：Linux 下给 ManPage 添加颜色
 description: Linux 下使用 `man` 命令的时候没有一些颜色，看起来不输入，因此可以添加一些颜色。
 slug: linux-manpage
 date: 2023-10-14 11:51:30+0000
-featuredImage:
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/5ff553b97506df9c7c23/47e8336324a8e384a358bb8d2f43b79b14b563ca2fe1799f58222c9d595d5644.webp"
 tags:
   - linux
   - tips

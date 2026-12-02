@@ -3,13 +3,13 @@ title: "ChatGPT Image 生成图片的提示词"
 description: ""
 slug: ""
 date: 2026-08-17T16:18:19+08:00
-draft: true
+draft: false
 categories:
   - AI
 tags: 
   - AI
   - ACGI
-featuredImage: ""
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/10a4562e3f7526844627/4d12fa2300082b12d618053cc48ac16548cbbf4772acd73d31f076edda38777f.webp"
 weight: 1
 ---
 

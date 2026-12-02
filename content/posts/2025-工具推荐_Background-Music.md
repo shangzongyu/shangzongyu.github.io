@@ -3,6 +3,7 @@ title: '工具推荐：macOS 分应用音量控制最佳实践：免费开源工
 description: ''
 slug: macos-background-music
 date: 2025-10-06 04:31:13+0000
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/b4c039c8a635422ee620/019cf9a65cf390911228ce73b1d1f45f326c50885c910890fa0467b6eb8ec125.webp"
 tags:
   - tools
   - macos
@@ -52,8 +53,3 @@ macOS 缺失的 “多应用音量管理” 功能，通过 background-music 这
 ## FAQ
 
 使用这个工具后有个问题就是，Airpod 耳机的在电脑和手机之间自动切换的功能就用不了了。
-
----
-
-**特别感谢**  
-本文由作者与 AI 协同创作完成，内容融合了真实应用体验和前沿工具解读，希望为大家带来实用且高效的 Mac 使用参考。
