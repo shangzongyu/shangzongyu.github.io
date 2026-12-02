@@ -11,7 +11,7 @@ featuredImage: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/po
 weight: 1
 ---
 
-记录每天自己 Shell 历史记录。
+记录每年自己 Shell 历史记录。
 
 <!--more-->
 

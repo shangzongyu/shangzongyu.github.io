@@ -10,6 +10,8 @@ tags:
 weight: 1
 ---
 
+> 主要整理 Redis 的一些问题以及解决方案。
+
 <!--more-->
 
 ## Redis Error：“ERR DEBUG command not allowed”

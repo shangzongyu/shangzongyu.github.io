@@ -10,6 +10,7 @@ tags:
   - tools
 weight: 1
 ---
+
 之前介绍过一个通过命令找查询天气的工具 [工具推荐：wttr-命令行查询天气]({{< relref "posts/2022-工具推荐_wttr-命令行查询天气.md" >}})，这次主要介绍另外一款命令行查询工具 [stormy](https://github.com/ashish0kumar/stormy) 。
 
 <!--more-->
