@@ -1,5 +1,6 @@
 """上传独立 Markdown 文章的本地配图。"""
 
+import errno
 import hashlib
 import html
 import os
@@ -239,6 +240,14 @@ def remove_uploaded_images(
                 removed += 1
         except FileNotFoundError:
             continue
+
+    # 从最内层开始回收空目录，保留仍有文件的目录。
+    for directory, _, _ in assets.walk(top_down=False):
+        try:
+            directory.rmdir()
+        except OSError as error:
+            if error.errno not in {errno.ENOENT, errno.ENOTEMPTY, errno.EEXIST}:
+                raise
     return removed
 
 
