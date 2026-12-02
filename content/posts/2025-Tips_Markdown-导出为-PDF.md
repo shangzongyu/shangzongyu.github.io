@@ -3,7 +3,7 @@ title: "Tips: Markdown 导出为 PDF"
 description: 我现在写文档使用 Markdown 进行编写，有时候需要文档发送给其他人，如果对方是程序员还好，如果不是他们不懂 Markdown，如果文档里面包含图片，对他们就相当于用不了。
 slug: tips-markdown-to-pdf
 date: 2024-01-08 10:07:22+0000
-cover: "2025-Tips_Markdown-导出为-PDF.assets/cover.webp"
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/707fa73c5294fafcf7e1/abe2c94b4579f60892a6e40a34d23dca46385d55d16a7a1be247f8bdbfcbc0f6.webp"
 tags:
   - markdown
   - pdf

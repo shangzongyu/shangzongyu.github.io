@@ -3,7 +3,7 @@ title: Tips：SSH 配置通过跳板机连接目标主机
 description: "SSH 跳板机"
 slug: tip-sssh
 date: 2024-12-11 12:06:52+0000
-cover: "2024-Tips_SSH-配置通过跳板机连接目标主机.assets/cover.webp"
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/36a1c4bdaa1a88eaabd4/a703fc3a748aa3822286fcde9a1035beac407e1b61e706b726094e9880d06985.webp"
 categories:
   - Tips
 tags:

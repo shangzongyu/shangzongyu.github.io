@@ -3,8 +3,10 @@ title: "文科生的 macOS 使用指南"
 description: 适合文科生的 macOS 工具和使用技巧
 slug: macos-guide-for-liberal-arts
 date: 2026-04-18T00:00:00+08:00
-cover: "2026-给文科生的-macOS-使用指南.assets/cover.webp"
-draft: true
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/c34b21bac3f7ddcbb039/f9e917bbabe8cf8f78b3a93c6bed1ec9511de623622813bd188164eb4ba7839c.webp"
+draft: false
+categories:
+  - 工具推荐
 weight: 1
 ---
 

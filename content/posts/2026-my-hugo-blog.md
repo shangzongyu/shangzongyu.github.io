@@ -3,7 +3,7 @@ title: "我的 Hugo 博客工作流：从 Typora 写作到 GitHub Pages 发布"
 description: 用 mise 新建和预览 Hugo 草稿，在 Typora 写作，提交前用 zhlint 检查中文排版，最后通过 GitHub Actions 发布。
 slug: "my-hugo-blog"
 date: 2026-12-01T18:23:41+08:00
-cover: "2026-my-hugo-blog.assets/cover.png"
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/53554575259e38667621/80dbd439359a11a8477d8dd8ea8d36e9541fb9806235f147ca2eb24ecf0022ef.png"
 tags:
   - Hugo
   - 博客

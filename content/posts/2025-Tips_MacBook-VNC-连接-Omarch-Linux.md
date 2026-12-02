@@ -3,7 +3,7 @@ title: "Tips：MacBook VNC 连接 Omarchy Linux"
 description: 
 slug: tips-macbook-vnc-omarchy-linux
 date: 2025-11-18T19:17:00+08:00
-cover: "2025-Tips_MacBook-VNC-连接-Omarch-Linux.assets/cover.webp"
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/58cc7e452249e42a6ab5/4feee3805a61166c268ffb218f4f38411cd7f2c02485d53e66514e131558e492.webp"
 tags:
   - tips
   - Linux

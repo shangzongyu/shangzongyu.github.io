@@ -3,7 +3,7 @@ title: "Markdown 语法与工具"
 description: 从一篇可复制的笔记学会 Markdown 常用语法，了解 Typora、妙言和 VS Code 的编辑、预览与导出方式
 slug: markdown-macos-writing-tools
 date: 2026-04-18T00:00:00+08:00
-cover: "2026-Markdown-语法与工具.assets/cover.webp"
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/0ea73411e0ccd355209c/9b6da07c32abb7481880eca184abd6c45543b086da68c85e1af86c2675d8adf8.webp"
 draft: false
 tags:
   - Markdown

@@ -3,7 +3,7 @@ title: '工具推荐：macOS 分应用音量控制最佳实践：免费开源工
 description: ''
 slug: macos-background-music
 date: 2025-10-06 04:31:13+0000
-cover: "2025-工具推荐_Background-Music.assets/cover.webp"
+cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/b4c039c8a635422ee620/019cf9a65cf390911228ce73b1d1f45f326c50885c910890fa0467b6eb8ec125.webp"
 tags:
   - tools
   - macos
