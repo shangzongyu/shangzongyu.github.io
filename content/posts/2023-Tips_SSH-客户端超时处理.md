@@ -3,7 +3,7 @@ title: "Tips: SSH 客户端超时处理"
 description: "''"
 slug: ssh
 date: 2023-10-14 10:47:46+0000
-featuredImage:
+cover: "2023-Tips_SSH-客户端超时处理.assets/cover.webp"
 tags:
   - tips
   - ssh

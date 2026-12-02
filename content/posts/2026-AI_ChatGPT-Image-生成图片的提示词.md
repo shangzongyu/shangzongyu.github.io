@@ -9,7 +9,7 @@ categories:
 tags: 
   - AI
   - ACGI
-featuredImage: ""
+cover: "2026-AI_ChatGPT-Image-生成图片的提示词.assets/cover.webp"
 weight: 1
 ---
 

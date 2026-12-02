@@ -3,6 +3,7 @@ title: '工具推荐：markitdown - 转换文件为 Markdown'
 description: '一个 Python 工具转换文件为 Markdown，方便自己使用 Markdown 成为的笔记。'
 slug: markitdown-markdown
 date: 2024-12-21 06:56:21+0000
+cover: "2024-工具推荐_markitdown.assets/cover.webp"
 tags:
   - tools
 weight: 1

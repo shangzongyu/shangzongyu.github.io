@@ -3,7 +3,7 @@ title: "Tips: MySQL 和 PostgreSQL 的远程连接设置"
 description: 
 slug: mysql-postgresql
 date: 2024-12-02 02:41:53+0000
-featuredImage:
+cover: "2024-Tips_MySQL-和-PostgreSQL的远程连接设置.assets/cover.webp"
 tags:
   - postgresql
   - mysql

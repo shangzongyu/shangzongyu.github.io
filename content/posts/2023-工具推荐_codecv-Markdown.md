@@ -3,7 +3,7 @@ title: "工具推荐: codecv - Markdown 简历工具"
 description: ''
 slug: codecv-markdown
 date: 2023-07-28 03:00:09+0000
-featuredImage:
+cover: "2023-工具推荐_codecv-Markdown.assets/cover.webp"
 tags:
   - markdown
   - resume
