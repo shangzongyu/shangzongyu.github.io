@@ -52,3 +52,30 @@ Omarchy 也把 Codex、Claude Code 和 OpenCode 等 AI 助手的启动入口做�
 我安装之后最大的问题是就是没有 WIFI，我用的是 Codex，登录成功后，我就让 Codex 自己帮助我解决 WIFI 的问题，这个问题很容易就解决了，在没有 AI 之前，需要查找很多资料才能解决，效率真的是高。
 
 正文截图和封面壁纸均来自 [Omarchy 4.5 官方发布说明](https://omarchy.org/news/2026/11/omarchy-4-5/)。封面壁纸《Liftoff》由 Tom Ballard 创作。
+
+## 安装自己使用的软件
+
+系统安装好后发现我常用的工具 `tree` 和 `ifconfig` 有缺失，需要安装：
+
+```sh
+sudo pacman -S tree
+sudo pacman -S net-tools
+```
+
+### net-tools
+
+`ifconfig` 由 `net-tools` 提供。Arch Linux 的 `net-tools` 包含以下 11 个命令。[Arch Linux 软件包文件列表](https://archlinux.org/packages/core/x86_64/net-tools/files/)
+
+| 命令 | 用途 |
+| --- | --- |
+| `ifconfig` | 查看和配置网络接口与 IP 地址 |
+| `netstat` | 查看网络连接、监听端口和协议统计 |
+| `route` | 查看和修改路由表 |
+| `arp` | 查看和修改 IPv4 地址与 MAC 地址的映射 |
+| `ipmaddr` | 查看和管理多播地址 |
+| `iptunnel` | 查看和管理 IP 隧道 |
+| `mii-tool` | 查看和设置以太网链路的速率、双工模式和自动协商 |
+| `nameif` | 根据 MAC 地址给网络接口改名 |
+| `rarp` | 查看和管理反向 ARP 表 |
+| `plipconfig` | 配置通过并口通信的 PLIP 接口 |
+| `slattach` | 将串口用作 SLIP 等网络接口 |
