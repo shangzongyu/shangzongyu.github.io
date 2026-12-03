@@ -33,6 +33,24 @@ Sigma 文件管理器是一款跨平台的桌面文件管理工具，提供高�
 - 乔木 X 助手 [https://chromewebstore.google.com/detail/%E4%B9%94%E6%9C%A8-x-%E5%8A%A9%E6%89%8B-%C2%B7-qiaomu-x-helper/npbekbjlplpiopckedfiggpdkgaaflll](https://chromewebstore.google.com/detail/%E4%B9%94%E6%9C%A8-x-%E5%8A%A9%E6%89%8B-%C2%B7-qiaomu-x-helper/npbekbjlplpiopckedfiggpdkgaaflll)
 
 
+## 屏幕共享工具 - Mousehop
+
+主要在 MacOS + Linux 做。
+
+## Secretive - Mac 上的硬件级 SSH 密钥保险箱。
+
+利用 Mac 的 Secure Enclave（安全隔区）保护 SSH 私钥，防止私钥被恶意软件或其他程序复制和导出。
+
+不只是加密保存 SSH 密钥，而是让私钥始终留在安全硬件中，需要身份验证时由硬件完成签名，避免私钥文件被复制或泄露。
+
+对于经常使用 SSH、GitHub 和远程服务器的开发者尤其有用。
+
+https://github.com/maxgoedjen/secretive
+
+安装好后如何使用。
+
+## 工具推荐：
+
 ## Others
 
 - [https://github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
