@@ -3,7 +3,7 @@ title: "ChatGPT Image 生成图片的提示词"
 description: ""
 slug: ""
 date: 2026-08-17T16:18:19+08:00
-draft: false
+draft: true
 categories:
   - AI
 tags: 
