@@ -5,12 +5,12 @@ slug: markdown-macos-writing-tools
 date: 2026-04-18T00:00:00+08:00
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/0ea73411e0ccd355209c/9b6da07c32abb7481880eca184abd6c45543b086da68c85e1af86c2675d8adf8.webp"
 draft: false
-tags:
-  - Markdown
-  - 写作工具
-  - macOS
 categories:
   - 工具推荐
+tags:
+  - markdown
+  - 写作工具
+  - macos
 weight: 1
 ---
 

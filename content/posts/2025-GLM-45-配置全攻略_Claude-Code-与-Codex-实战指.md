@@ -4,8 +4,10 @@ description: 智谱最新推出的 **GLM 4.5** 是一款面向编程和智能应
 slug: glm-45-claude-code-codex
 date: 2025-09-27 08:22:56+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_GLM-Coding.webp
-tags:
+categories:
   - AI
+tags:
+  - ai
   - tools
 weight: 1
 ---

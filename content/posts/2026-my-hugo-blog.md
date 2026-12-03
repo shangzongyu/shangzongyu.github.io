@@ -4,12 +4,12 @@ description: 用 mise 新建和预览 Hugo 草稿，在 Typora 写作，提交�
 slug: "my-hugo-blog"
 date: 2026-12-01T18:23:41+08:00
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/53554575259e38667621/80dbd439359a11a8477d8dd8ea8d36e9541fb9806235f147ca2eb24ecf0022ef.png"
-tags:
-  - Hugo
-  - 博客
-  - GitHub Pages
 categories:
-  - Tips
+  - 技巧
+tags:
+  - hugo
+  - 博客
+  - github-pages
 weight: 1
 ---
 

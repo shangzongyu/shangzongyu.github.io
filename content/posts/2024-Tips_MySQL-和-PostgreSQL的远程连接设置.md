@@ -1,12 +1,14 @@
 ---
 title: "Tips: MySQL 和 PostgreSQL 的远程连接设置"
-description: 
+description: "在 Ubuntu 上开启 MySQL 和 PostgreSQL 的远程连接，包括监听地址和用户授权设置。"
 slug: mysql-postgresql
 date: 2024-12-02 02:41:53+0000
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/7485092670eb9e618f9b/a564aa5a157f68aa484af344fd70f2a4c3306e59e207c3abefd503325d557f98.webp"
+categories:
+  - 技巧
 tags:
-  - postgresql
   - mysql
+  - postgresql
 weight: 1
 ---
 

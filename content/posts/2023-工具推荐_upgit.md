@@ -1,9 +1,11 @@
 ---
 title: "工具推荐: upgit - 把 Github 作为 Blog 的图床"
-description:
+description: "upgit 是跨平台的命令行上传工具，把本地文件传到 GitHub 图床并直接输出 Markdown 链接。"
 slug: upgit-github
 date: 2023-07-26 10:39:57+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_upgit-cover.webp
+categories:
+  - 工具推荐
 tags:
   - blog
   - github

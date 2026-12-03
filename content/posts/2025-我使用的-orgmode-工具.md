@@ -1,12 +1,14 @@
 ---
 title: "2025 我使用的 Orgmode 工具"
-description: 
+description: "Org 文档比 Markdown 更好用，这篇介绍自己在电脑和手机上使用的 Org 工具。"
 slug: orgmode-tools
 date: 2025-11-27T10:51:26+08:00
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/upgit_20251127_orgmode-cover.png
+categories:
+  - 工具推荐
 tags:
-  - Tools
-  - Org
+  - tools
+  - org
 weight: 1
 ---
 

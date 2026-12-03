@@ -4,9 +4,12 @@ description: '使用工具 poppler 把 PDF 文档转换为图片'
 slug: pdf
 date: 2023-07-26 08:03:08+0000
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/82230439aece88c26733/8f06c28ee51257e20e08a1ca4f93cd80efb97b51c2f98d22cc05b909b373bfbf.webp"
+categories:
+  - 技巧
 tags:
   - command-line
   - tools
+  - pdf
 weight: 1
 ---
 

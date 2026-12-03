@@ -1,12 +1,15 @@
 ---
 title: Arch Linux 中安装和配置 QT5 的开发环境
-description: 
+description: "在 Arch Linux 上用 pacman 安装 Qt5、Qt 工具和 Qt Creator，并完成基本配置。"
 slug: arch-linux-qt5
 date: 2024-11-09 08:43:09+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_2024-Arch-Linux-中安装和配置-QT5-的开发环境.webp
+categories:
+  - 技巧
 tags:
-  - development
-  - QT
+  - linux
+  - qt
+  - dev
 weight: 1
 ---
 

@@ -4,6 +4,8 @@ description: Obsidian 默认的情况下一行显示一张，如果想要照片�
 slug: tips-obsidian
 date: 2023-03-13 06:34:23+0000
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/5936d04b4af41006ac59/cf227ffe718b0fb753e7fd8d2d7cac9ca8c8036327763b2510dc10bf6fcd5808.webp"
+categories:
+  - 技巧
 tags:
   - obsidian
 weight: 1

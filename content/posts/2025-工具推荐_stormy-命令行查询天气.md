@@ -1,9 +1,11 @@
 ---
 title: "工具推荐：stormy 命令行查询天气"
-description:
+description: "stormy 是用 Go 写的命令行天气工具，一个二进制就能查，缺点是只支持英文。"
 slug: stormy-weather
 date: 2025-11-17T14:28:42+08:00
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251117_stormy-cover.webp
+categories:
+  - 工具推荐
 tags:
   - weather
   - command-line

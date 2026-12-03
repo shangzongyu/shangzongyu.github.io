@@ -1,11 +1,14 @@
 ---
 title: '工具推荐：Wakapi'
-description: ''
+description: "Wakapi 是自托管的 WakaTime 兼容服务端，用来统计和展示自己的编程活动，数据留在自己手里。"
 slug: wakapi
 date: 2025-08-30 08:44:46+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_wakapi-cover.webp
+categories:
+  - 工具推荐
 tags:
   - tools
+  - dev
 weight: 1
 ---
 

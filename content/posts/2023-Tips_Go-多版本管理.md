@@ -1,9 +1,11 @@
 ---
 title: 'Go 多版本管理'
-description: 
+description: "记录 gvm 等几款 Go 版本管理工具，方便在不同项目之间切换 Go 版本。"
 slug: go-version-manager-tools
 date: 2023-07-28 09:55:20+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_2023-Go-多版本管理.webp
+categories:
+  - 技巧
 tags:
   - go
   - tools

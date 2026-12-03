@@ -4,6 +4,8 @@ description: '帮助用户通过图形化查看仓库的贡献度'
 slug: git-commits-visualizer-git
 date: 2023-07-28 02:25:18+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_2023-工具推荐_git-commits-visualizer-本地-Git-仓库可视化贡献图.webp
+categories:
+  - 工具推荐
 tags:
   - tools
   - git

@@ -1,9 +1,11 @@
 ---
 title: "工具推荐: codecv - Markdown 简历工具"
-description: ''
+description: "用 Markdown 写简历再导出 PDF，codecv 支持自己部署，自带多种模板。"
 slug: codecv-markdown
 date: 2023-07-28 03:00:09+0000
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/71af8c901fa93c79c88b/17b15fb9bf85145c0864201e45540905b6d534b389db5fb8029ad6a45e3636c2.webp"
+categories:
+  - 工具推荐
 tags:
   - markdown
   - resume

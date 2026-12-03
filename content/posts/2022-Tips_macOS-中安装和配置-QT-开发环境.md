@@ -1,11 +1,12 @@
 ---
 title: "Tips：macOS 中安装和配置 Qt 开发环境"
-description: 
+description: "在 macOS 上用 Homebrew 安装 Qt 和 Qt Creator，并配置好开发环境。"
 slug: macos-config-qt
 date: 2022-05-02 06:37:50+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_2022-macOS-中安装和配置-QT-开发环境-cover.webp
+categories:
+  - 技巧
 tags:
-  - tips
   - macos
   - qt
 weight: 1

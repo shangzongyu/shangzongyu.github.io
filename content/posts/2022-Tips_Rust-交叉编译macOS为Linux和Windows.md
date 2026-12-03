@@ -1,9 +1,11 @@
 ---
 title: "Tips: Rust 交叉编译 macOS 为 Linux 和 Windows"
-description: 
+description: "在 macOS 上把 Rust 程序静态链接交叉编译到 Linux 和 Windows，并说明需要的工具链。"
 slug: rust-macos-linux-windows
 date: 2022-05-15 06:23:27+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_2022-Rust-交叉编译macOS为Linux和Windows.webp
+categories:
+  - 技巧
 tags:
   - linux
   - rust

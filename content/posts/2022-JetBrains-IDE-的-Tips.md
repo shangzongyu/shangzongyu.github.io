@@ -4,8 +4,9 @@ description: "JetBrains IDE 的一些技巧"
 slug: jetbrains-ide-tips
 date: 2022-10-27 15:13:25+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_2022-JetBrains-IDE-的-Tips.webp
+categories:
+  - 技巧
 tags:
-  - tips
   - editor
 weight: 1
 ---

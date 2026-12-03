@@ -1,17 +1,16 @@
 ---
 title: "在 2015 款 MacBook Pro 上安装 Omarchy 作为桌面环境"
 description: "在旧 MacBook 上安装 Linux 桌面环境，配置常用工具和软件"
-slug: Omarchy-on-macbook-pro-2015
+slug: omarchy-on-macbook-pro-2015
 date: 2026-12-01T20:00:00+08:00
 featuredImage: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/20130489963fa0aefe67/2760891b414f8f0a0a54a9d61311e3386ff102d8dfdf78b3b750c9ad0a9e6e45.webp"
-tags:
-  - OS
-  - Linux
-  - Omarchy
-  - AI
-  - MacBook
 categories:
   - 折腾
+tags:
+  - os
+  - linux
+  - omarchy
+  - macos
 draft: false
 weight: 1
 ---

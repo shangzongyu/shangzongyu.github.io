@@ -1,9 +1,11 @@
 ---
 title: '工具推荐：Wave Terminal - 可以通过命令行控制 GUI 的终端'
-description: ''
+description: "Wave Terminal 能在终端里预览文件、查看系统监控、打开内置浏览器，还可以远程编辑文件。"
 slug: wave-terminal-gui
 date: 2024-12-16 06:51:58+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_wave-cover.webp
+categories:
+  - 工具推荐
 tags:
   - terminal
   - tools

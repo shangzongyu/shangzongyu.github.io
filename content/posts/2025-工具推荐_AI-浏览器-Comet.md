@@ -1,14 +1,16 @@
 ---
 title: "工具推荐：AI 浏览器 Comet"
-description: 
+description: "Perplexity 出品的 AI 浏览器 Comet，可以直接在浏览器里搜索、总结和操作页面。"
 slug: ai-browser-comet
 date: 2025-11-19T10:41:46+08:00
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251119_perplexity-cover.png
 weight: 1
+categories:
+  - 工具推荐
 tags:
-  - Broswer
-  - AI
-  - Tools
+  - browser
+  - ai
+  - tools
 ---
 
 今年有好几家公司都出了 AI 浏览器，自己也尝试了一款 AI 浏览器器 [Comet](https://www.perplexity.ai/comet)，它是 Perplexiy 推出的浏览器，集成自己 AI Perplexiy。

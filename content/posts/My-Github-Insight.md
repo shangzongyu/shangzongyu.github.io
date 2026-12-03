@@ -1,12 +1,15 @@
 ---
 title: "My Github Insight"
-description: 
+description: "用 GitHub 年度报告和 certificate 网站，查看并留存自己每年的贡献数据。"
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/upgit_20251229_shangzongyu_2025_yearly_report-cover.webp
 date: 2025-12-29T11:59:38+08:00
 slug: my-github-insight
+categories:
+  - 工具推荐
 tags:
   - terminal
   - tools
+  - github
 weight: 1
 ---
 

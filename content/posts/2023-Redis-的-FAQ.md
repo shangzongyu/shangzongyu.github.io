@@ -1,12 +1,14 @@
 ---
 title: 'Redis 的 FAQ'
-description: ''
+description: "整理 Redis 使用中遇到的问题和解决方案，比如如何开启 DEBUG 命令。"
 slug: redis-error-err-debug-command-not-allowed
 date: 2023-07-26 10:24:40+0000
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_redis.webp
+categories:
+  - 技巧
 tags:
   - redis
-  - FAQ
+  - faq
 weight: 1
 ---
 

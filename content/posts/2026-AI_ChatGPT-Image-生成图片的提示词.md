@@ -1,14 +1,15 @@
 ---
 title: "ChatGPT Image 生成图片的提示词"
-description: ""
-slug: ""
+description: "收集在 ChatGPT 里用 GPT Image 生成图片的提示词，包括人像和海报等场景。"
+slug: chatgpt-image-prompts
 date: 2026-08-17T16:18:19+08:00
 draft: true
 categories:
   - AI
-tags: 
-  - AI
-  - ACGI
+tags:
+  - ai
+  - aigc
+  - prompt
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/10a4562e3f7526844627/4d12fa2300082b12d618053cc48ac16548cbbf4772acd73d31f076edda38777f.webp"
 weight: 1
 ---

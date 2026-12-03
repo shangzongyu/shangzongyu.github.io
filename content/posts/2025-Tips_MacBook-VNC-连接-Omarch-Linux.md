@@ -1,15 +1,15 @@
 ---
 title: "Tips：MacBook VNC 连接 Omarchy Linux"
-description: 
+description: "Omarchy 用的是 Wayland，TigerVNC 用不了，改用 wayvnc 配合 Mac 自带的 VNC 客户端连接。"
 slug: tips-macbook-vnc-omarchy-linux
 date: 2025-11-18T19:17:00+08:00
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/58cc7e452249e42a6ab5/4feee3805a61166c268ffb218f4f38411cd7f2c02485d53e66514e131558e492.webp"
-tags:
-  - tips
-  - Linux
-  - VNC
 categories:
-  - Tips
+  - 技巧
+tags:
+  - linux
+  - vnc
+  - macos
 weight: 1
 ---
 

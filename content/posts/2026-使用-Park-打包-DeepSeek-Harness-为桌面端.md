@@ -1,14 +1,15 @@
 ---
 title: "使用 Park 打包 DeepSeek Harness 为桌面端"
+description: "用 Pake 把 DeepSeek Harness 的 Web 界面打包成桌面应用，让不熟悉命令行的用户也能直接使用。"
 slug: packaging-deepseek-harness-with-park
 date: 2026-08-16T22:44:08+08:00
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2026/piclists_20260816_pake-deepseek-harness-cover.webp
 categories:
-  - 工具
+  - 工具推荐
 tags:
-  - AI Agents
-  - DeepSeek
-  - Harness
+  - ai-agents
+  - deepseek
+  - harness
 weight: 1
 ---
 

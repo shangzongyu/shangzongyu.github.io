@@ -1,12 +1,14 @@
 ---
 title: "Tips: Python 脚本打包为可执行二进制"
-description: 前言：最近需要使用 Python 写一个脚本，但是我不想在所在机器安装 Python 环境，因此就在想有没有可以把 Python 脚本打包为可执行的二进制程序，找到了 Nuitka，一个强大的 Python 编译器，可以将 Python
+description: 用 Nuitka 把 Python 脚本编译成单个可执行文件，目标机器不需要安装 Python 环境。
 slug: tips-python-script-binary
 date: 2025-05-27 09:32:08+0000
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/6464055b389092405eee/7327a3e5fd4cf147fa11f7087ca45cf31647bfe8d38cae71303399646395112e.webp"
+categories:
+  - 技巧
 tags:
-  - tips
   - python3
+  - command-line
 weight: 1
 ---
 

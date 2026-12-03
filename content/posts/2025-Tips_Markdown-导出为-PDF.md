@@ -4,6 +4,8 @@ description: 我现在写文档使用 Markdown 进行编写，有时候需要文
 slug: tips-markdown-to-pdf
 date: 2024-01-08 10:07:22+0000
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/707fa73c5294fafcf7e1/abe2c94b4579f60892a6e40a34d23dca46385d55d16a7a1be247f8bdbfcbc0f6.webp"
+categories:
+  - 技巧
 tags:
   - markdown
   - pdf

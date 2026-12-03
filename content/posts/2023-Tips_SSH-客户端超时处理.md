@@ -1,11 +1,12 @@
 ---
 title: "Tips: SSH 客户端超时处理"
-description: "''"
+description: "SSH 长时间不操作会自动断线，这里记录 Windows 图形客户端、Mac 和 Linux 各自的 keepalive 设置方法。"
 slug: ssh
 date: 2023-10-14 10:47:46+0000
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/1375ade9449c37280965/891303ba8929da22c73d22c6be67cb602590d0aeefbe3ef76d7e5ed9c4ae8785.webp"
+categories:
+  - 技巧
 tags:
-  - tips
   - ssh
   - faq
 weight: 1

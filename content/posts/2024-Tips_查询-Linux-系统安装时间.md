@@ -5,10 +5,9 @@ slug: tips-linux
 date: 2024-01-14 03:20:54+0000
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/5df5ae4b6f9390de8015/c36a1525033ae97fef3956cc02a80237867b796d61c7b9e7156a90978592566b.webp"
 categories:
-  - Tips
+  - 技巧
 tags:
   - linux
-  - tips
 weight: 1
 ---
 
