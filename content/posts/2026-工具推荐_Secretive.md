@@ -1,15 +1,15 @@
 ---
 title: "工具推荐：Secretive，把 SSH 私钥留在 Mac 的安全隔区"
 description: "用 Secretive 在 Mac 上生成硬件保护的 SSH 密钥，接入 GitHub 和远程服务器，并在换电脑时更换密钥。"
-slug: ""
+slug: secretive
 date: 2026-12-03T13:14:11+08:00
-draft: true
+draft: false
 categories:
   - 工具推荐
 tags:
-  - macOS
-  - SSH
-featuredImage: "2026-工具推荐_Secretive.assets/cover.png"
+  - macos
+  - ssh
+featuredImage: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/1ac54c079e7288cb4d50/7d3938c565b69af5d848c1dafc783439cba92e944f0899dcb9214bbcbbe03920.png"
 weight: 1
 ---
 
@@ -35,7 +35,7 @@ brew install --cask secretive
 
 点 Secretive 右上角的 **+** 新建密钥，名字可以取 `GitHub - MacBook`，密钥类型选 ECDSA-256，保护级别选 **Require Authentication**。创建后复制公钥，并记下详情里 **Public Key Path** 显示的公钥文件路径。手头已有的 SSH 私钥无法导入安全隔区，可以先保留旧密钥，等新密钥验证通过后再决定是否撤销旧公钥。[Secretive 常见问题](https://github.com/maxgoedjen/secretive/blob/main/FAQ.md)
 
-![Secretive 的密钥详情页，显示右上角的新建按钮、代理状态，以及选中密钥的公钥和文件路径](2026-工具推荐_Secretive.assets/secretive-app.png)
+![Secretive 的密钥详情页，显示右上角的新建按钮、代理状态，以及选中密钥的公钥和文件路径](https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/1ac54c079e7288cb4d50/85cd3969da7238a4f78e7822762a626f5a026b8b22c7ba73b073d624ef0341d0.png)
 
 图中是项目文档使用的示例密钥。[Secretive 官方截图](https://github.com/maxgoedjen/secretive/blob/v4.0.0/README.md)
 
