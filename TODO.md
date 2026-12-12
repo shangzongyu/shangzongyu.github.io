@@ -25,6 +25,10 @@ Sigma 文件管理器是一款跨平台的桌面文件管理工具，提供高�
 - 之后 AI 出来了，Tolori；
 - 然后是 [quiet-md]([https://github.com/s1dashu/quiet-md](https://github.com/s1dashu/quiet-md))
 
+## pi-durable-bot
+
+- https://pots.sh/
+
 ## 美化功能
 
 ## 提高 X 的使用体验
@@ -32,14 +36,13 @@ Sigma 文件管理器是一款跨平台的桌面文件管理工具，提供高�
 - [https://github.com/os6/x-minimal](https://github.com/os6/x-minimal)
 - 乔木 X 助手 [https://chromewebstore.google.com/detail/%E4%B9%94%E6%9C%A8-x-%E5%8A%A9%E6%89%8B-%C2%B7-qiaomu-x-helper/npbekbjlplpiopckedfiggpdkgaaflll](https://chromewebstore.google.com/detail/%E4%B9%94%E6%9C%A8-x-%E5%8A%A9%E6%89%8B-%C2%B7-qiaomu-x-helper/npbekbjlplpiopckedfiggpdkgaaflll)
 
-
 ## 屏幕共享工具 - Mousehop
 
 主要在 MacOS + Linux 做。
 
 ## Secretive - Mac 上的硬件级 SSH 密钥保险箱。
 
-利用 Mac 的 Secure Enclave（安全隔区）保护 SSH 私钥，防止私钥被恶意软件或其他程序复制和导出。
+利用 Mac 的 Secure Enclave (安全隔区) 保护 SSH 私钥，防止私钥被恶意软件或其他程序复制和导出。
 
 不只是加密保存 SSH 密钥，而是让私钥始终留在安全硬件中，需要身份验证时由硬件完成签名，避免私钥文件被复制或泄露。
 
@@ -55,3 +58,39 @@ https://github.com/maxgoedjen/secretive
 
 - [https://github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
 - REA 逆向项目
+
+## Rex
+
+第一感觉字体渲染真的好看和清晰呀。
+
+> 20261204
+
+- https://www.superlogical.com/rex/docs/installation
+
+## HermesAgents
+
+- https://hermesagent.com/
+
+## Pots
+
+> Bot
+
+- https://github.com/Crokily/pi-durable-bot
+
+## OpenBot
+
+- https://openbot.run/
+
+## fx.sh
+
+## dsh 的插件市场
+
+- <https://dsh.plus/>
+- <https://www.dsh.so/>
+
+### 苹果产品参数与测试工具
+
+- 官网：<https://hubweb.cn>
+- 介绍：收集苹果产品的详细参数，也提供一些测试工具。
+
+![宝藏网站 hubweb 的首页截图](https://raw.githubusercontent.com/shangzongyu/blog-image/main/2026/piclist_20260125_2026-Apple-%E7%9B%B8%E5%85%B3.webp)

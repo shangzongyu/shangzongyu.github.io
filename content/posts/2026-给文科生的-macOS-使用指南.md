@@ -6,7 +6,9 @@ date: 2026-04-18T00:00:00+08:00
 cover: "https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/c34b21bac3f7ddcbb039/f9e917bbabe8cf8f78b3a93c6bed1ec9511de623622813bd188164eb4ba7839c.webp"
 draft: true
 categories:
-  - 工具推荐
+  - 技巧
+tags:
+  - macos
 weight: 1
 ---
 
