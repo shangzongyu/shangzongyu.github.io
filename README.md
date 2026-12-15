@@ -1,10 +1,21 @@
-# 个人博客
+[![暮色中的湖面与山顶天文台](static/img/szy-notes-hero.webp)](https://shangzongyu.github.io/)
 
-基于 Hugo 和 AIOVTUE 主题的中文博客，使用 Typora 编辑，`upgit` / `piclist` 上传图片，GitHub Pages 托管。
+<h1 align="center">SZY Notes</h1>
 
-## 开发环境
+<p align="center">生命不熄，Coding 不止</p>
 
-使用 [mise](https://mise.jdx.dev/getting-started.html) 管理工具版本和常用任务。先安装 mise，再在项目根目录执行：
+<p align="center">
+  <a href="https://shangzongyu.github.io/"><strong>阅读博客</strong></a> ·
+  <a href="content/posts/">文章源码</a> ·
+  <a href="scripts/README.md">写作工具</a> ·
+  <a href="config/_default/">站点配置</a>
+</p>
+
+这是我的中文个人博客，记录开发技巧、工具体验和折腾电脑的过程。站点用 Hugo 和 [AIOVTUE](https://github.com/shangzongyu/hugo-theme-aiovtue) 搭建，托管在 GitHub Pages。
+
+## 本地预览
+
+安装 [mise](https://mise.jdx.dev/getting-started.html) 后，在仓库根目录完成首次设置。
 
 ```bash
 mise trust
@@ -12,42 +23,50 @@ mise install
 mise run hooks:install
 ```
 
-[mise.toml](mise.toml) 固定 Hugo Extended、Go、Dart Sass、Node.js、Python、uv、zhlint 和 pre-commit 的版本。Python 脚本依赖仍由 uv 管理。
-
-主题通过 Hugo Modules 引用自己的 fork (`github.com/shangzongyu/hugo-theme-aiovtue`)，版本固定在 `go.mod`。升级时先验证主题，再更新模块版本。分类和标签图表使用随站点发布的 Apache ECharts 5.6.0 精简版，下载的主题模块不包含这组 vendor 资源，分发文件与许可由博客的 `static/vendor/echarts/` 提供。
-
-## 常用命令
+之后每次预览只需运行一条命令。
 
 ```bash
-# 本地预览（含草稿、过期和未来文章）
 mise run dev
-
-# 指定预览端口
-mise run dev --port 8080
-
-# 新建文章
-mise run blog:new "文章标题" -c 工具推荐
-
-# 检查或修复文章格式
-mise run lint
-mise run fix
-
-# 构建静态网站
-mise run build
 ```
 
-其他博客操作见[脚本工具说明](scripts/README.md)。任务参数会传递给对应命令；也可以用 `mise exec -- <命令>` 运行项目工具，无需激活 shell。
+打开 [localhost:1313](http://localhost:1313/) 即可预览，也能看到草稿、已过期和定时发布的文章。要换端口，运行 `mise run dev --port 8080`。
 
-## 部署
+## 写作与检查
 
-推送 `master` 后，GitHub Actions 自动构建并部署到 `gh-pages`。CI 通过 [mise-action](https://github.com/jdx/mise-action) 安装 `mise.toml` 中指定的 Hugo Extended、Go 和 Dart Sass。
+我用 Typora 编辑 [Markdown 文章](content/posts/)。写作时，配图放在文章旁的同名 `.assets/` 目录，用相对路径引用。需要上传时，可以用 `upgit` 或 PicList。
 
-启动 Docker 后，在仓库根目录用以下命令通过 [act](https://nektosact.com/) 测试构建作业。工作流会跳过部署步骤。
+| 操作 | 命令 |
+| --- | --- |
+| 新建草稿并指定分类 | `mise run blog:new "文章标题" -c 工具推荐` |
+| 检查中文排版 | `mise run lint` |
+| 自动修复排版 | `mise run fix` |
+| 构建静态站点 | `mise run build` |
+
+上传配图、批量更新日期或修复指定目录的排版，详见[写作工具说明](scripts/README.md)。
+
+## 发布与维护
+
+推送到 `master` 后，[GitHub Actions](.github/workflows/deploy.yml) 会自动构建站点并部署到 `gh-pages`。提交拉取请求时只检查构建。
+
+<details>
+<summary>在本地测试 GitHub Actions 构建</summary>
+
+启动 Docker 后，在仓库根目录运行以下命令。[act](https://nektosact.com/) 会执行构建作业并跳过部署。
 
 ```bash
 mise run ci:build
 ```
 
-首次运行会下载 `act`、Docker 镜像和构建依赖。可以通过 `BLOG_ACT_IMAGE` 指定已有镜像，也可以用 `mise run ci:build -- --list` 只列出作业。
+首次运行会下载 `act`、Docker 镜像和构建依赖。可用 `BLOG_ACT_IMAGE` 指定已有镜像。只想查看作业列表时，运行 `mise run ci:build -- --list`。
 
-只检查站点是否能构建时，可以直接运行 `mise run build`。
+</details>
+
+<details>
+<summary>工具版本、主题与图表资源</summary>
+
+- **开发工具**的版本固定在 [mise.toml](mise.toml)，包括 Hugo Extended、Go、Dart Sass、Node.js、Python、uv、zhlint 和 pre-commit。用 `mise exec -- <命令>` 可直接运行项目工具，无需激活 shell。Python 脚本依赖由 uv 管理。
+- **持续集成**通过 [mise-action](https://github.com/jdx/mise-action) 安装项目指定版本的 Hugo Extended、Go 和 Dart Sass。
+- **主题**通过 Hugo Modules 引入我维护的 AIOVTUE 分支。升级时先验证主题，再更新 [go.mod](go.mod) 中的版本。
+- **分类和标签图表**使用 Apache ECharts 5.6.0 精简版。主题模块不包含这组资源，分发文件和许可证随站点保存在 [static/vendor/echarts/](static/vendor/echarts/)。
+
+</details>
