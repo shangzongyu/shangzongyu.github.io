@@ -2,7 +2,7 @@
 title: 工具推荐：cmd-wrapped - 查看 Shell 历史记录
 description: "cmd-wrapped 用 Rust 写成，可以统计并展示自己的 Shell 历史记录。"
 slug: cmd-wrapped
-date: 2023-12-20 16:00:00+0000
+date: 2026-12-29T23:32:58+08:00
 featuredImage: https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251114_2023-工具推荐_cmd-wrapped--查看命令行使用.webp
 categories:
   - 工具推荐
