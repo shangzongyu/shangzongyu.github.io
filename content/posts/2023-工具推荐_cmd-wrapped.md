@@ -41,7 +41,10 @@ cargo run -- 2023
 ./target/debug/cmd-wrapped 2023
 ```
 
-## 查看自己 2023 年命令使用
+
+## 年度
+
+### 2023 年命令使用
 
 我的运行结果如下图。
 
@@ -51,7 +54,7 @@ cargo run -- 2023
 
 ![cmd-wrapped-02](https://raw.githubusercontent.com/shangzongyu/blog-image/main/hashnode/2024/upgit_20240106_cmd-wrapped-02.png)
 
-## 查看自己 2024 年命令使用
+### 2024 年命令使用
 
 ![cmd-wrapped-2024](https://raw.githubusercontent.com/shangzongyu/blog-image/main/hashnode/2024/upgit_20241221_cmd-wrapped-2024.png)
 
@@ -59,7 +62,7 @@ cargo run -- 2023
 
 ![cmd-wrapped-2024-02](https://raw.githubusercontent.com/shangzongyu/blog-image/main/hashnode/2024/upgit_20241221_cmd-wrapped-2024-02.png)
 
-## 查看自己 2025 年命令使用
+### 2025 年命令使用
 
 ![cmd-wrapped-2025-00](https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251231_cmd-wrapped-00.webp)
 
@@ -67,7 +70,7 @@ cargo run -- 2023
 
 ![cmd-wrapped-2025-02](https://raw.githubusercontent.com/shangzongyu/blog-image/main/2025/piclist_20251231_cmd-wrapped-02.webp)
 
-## 查看自己 2026 年命令使用
+### 2026 年命令使用
 
 ![cmd-wrapped-2026-00](https://raw.githubusercontent.com/shangzongyu/blog-image/main/2026/piclist_20261229_cmd-wrapped-00.png)
 
