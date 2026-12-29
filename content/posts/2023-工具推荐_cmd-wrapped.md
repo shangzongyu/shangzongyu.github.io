@@ -69,8 +69,8 @@ cargo run -- 2023
 
 ## 查看自己 2026 年命令使用
 
-![cmd-wrapped-2026-00](https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/f0699537a0c7bd7fc691/8da282db45d7b9f45dae14ffd07735e009eda2e9cd17e2c1678ec4bb32260130.png)
+![cmd-wrapped-2026-00](https://raw.githubusercontent.com/shangzongyu/blog-image/main/2026/piclist_20261229_cmd-wrapped-00.png)
 
-![cmd-wrapped-2026-01](https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/f0699537a0c7bd7fc691/27531330c131f7328eba41ca591186a68eb15988858bc6ab496bae7794fe30c2.png)
+![cmd-wrapped-2026-01](https://raw.githubusercontent.com/shangzongyu/blog-image/main/2026/piclist_20261229_cmd-wrapped-01.png)
 
-![cmd-wrapped-2026-02](https://raw.githubusercontent.com/shangzongyu/blog-image/main/posts/f0699537a0c7bd7fc691/0ced6a8f8b54f70b73e594e4fc9844dcfdb9c4ee8b822eb24e80f6657add787f.png)
+![cmd-wrapped-2026-02](https://raw.githubusercontent.com/shangzongyu/blog-image/main/2026/piclist_20261229_cmd-wrapped-02.png)
