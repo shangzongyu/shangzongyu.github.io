@@ -59,28 +59,6 @@ https://github.com/maxgoedjen/secretive
 - [https://github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
 - REA 逆向项目
 
-## Rex
-
-第一感觉字体渲染真的好看和清晰呀。
-
-> 20261204
-
-- https://www.superlogical.com/rex/docs/installation
-
-## HermesAgents
-
-- https://hermesagent.com/
-
-## Pots
-
-> Bot
-
-- https://github.com/Crokily/pi-durable-bot
-
-## OpenBot
-
-- https://openbot.run/
-
 ## fx.sh
 
 ## dsh 的插件市场
